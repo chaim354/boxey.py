@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Boxes.py</Name>
+  <Repository>ghcr.io/florianfesti/boxes:latest</Repository>
+  <Registry>https://github.com/florianfesti/boxes/pkgs/container/boxes</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/florianfesti/boxes/issues</Support>
+  <Project>https://github.com/florianfesti/boxes</Project>
+  <Overview>Boxes.py is an open source box generator for laser cutters. It ships with many parametric generators (boxes, trays, drawer inserts, enclosures, gears, and more) and renders ready-to-cut SVG/PostScript/DXF files. This container runs BoxesServer, the web interface, so you can adjust parameters with a live preview and download the result. The generator is stateless &#8212; no persistent storage is required.</Overview>
+  <Category>Productivity:</Category>
+  <WebUI>http://[IP]:[PORT:8000]/</WebUI>
+  <TemplateURL/>
+  <Icon>https://raw.githubusercontent.com/florianfesti/boxes/master/static/boxes-logo.svg</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="WebUI Port" Target="8000" Default="8000" Mode="tcp" Description="Port for the BoxesServer web interface." Type="Port" Display="always" Required="true" Mask="false">8000</Config>
+</Container>
